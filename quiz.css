@@ -1,0 +1,192 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    font-family: Arial, sans-serif;
+    background-color: #001e4d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    overflow-x: hidden;
+}
+h1{
+    color:#f6d365;
+    font-size: 700;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 2.2rem;
+}
+.Subjects{
+    overflow-x:hidden;
+    width: 100%;
+    display: flex;
+    padding: 20px 0;
+    justify-content: flex-start;
+}
+.scroll-container{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    justify-content: flex-start;
+}
+ .sub{
+    flex: 0 0 20%;
+    background-color: #c1b1eb;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3s);
+    overflow: hidden;
+    transition: transform 0.3s
+ }
+ .sub:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+ }
+ .sub img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.5);
+ }
+ .sub h3{
+    text-align: center;
+    padding: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+    color: #ffffff;
+    background: #003366;
+ }
+ a{
+    text-decoration: none;
+    color:inherit;
+ }
+ .Subjects ::-webkit-scrollbar-thumb {
+    height: 8px;
+}
+
+.Subjects ::-webkit-scrollbar-thumb {
+    background-color: #f6d365;
+    border-radius: 5px;
+}
+.Subjects::-webkit-scrollbar-track {
+    background:rgba(255, 255, 255, 0.1);
+}
+.sub:hover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    border: 2px solid rgba(246, 211, 101, 0.6);
+    pointer-events: none;
+    animation: borderGlow 1s infinite alternate;
+}
+
+@keyframes borderGlow {
+    from {
+        border-color: rgba(246, 211, 101, 0.6);
+    }
+    to {
+        border-color: rgba(246, 211, 101, 1);
+    }
+}
+
+    h1 {
+        color: rgb(62, 174, 238);
+        text-align: center;
+        font-size: 2.5rem;
+        margin: 20px 0;
+        text-transform: uppercase;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); 
+    }
+.app{
+   background: #fff;
+   width: 90%;
+   max-width: 550px;
+   margin: 100px auto;
+   border-radius: 10px;
+   padding: 25px;
+}
+.app h1{
+    font-size: 30px;
+    color: #001e4d;
+    font-weight: 600;
+    border-bottom: 1px;
+    padding-bottom: 15px;
+}
+.quiz{
+    padding: 18px;
+}
+.quiz h2{
+   font-size: 25px;
+   color: #001e4d;
+   font-weight: 600;
+}
+.answer{
+    background: #fff;
+    color: #222;
+    font-weight: 450;
+    width: 100%;
+    border: 1px solid #111;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+.answer:hover{
+    background: purple;
+    color: white;
+}
+.btn{
+    background-color: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: 0;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* Fixed Images Below the Subjects */
+.fixed-images-bottom {
+    display: flex;
+    width: 100%;
+    padding: 0;
+    margin-top: 20px; /* Optional: Adds a little space above the images */
+}
+
+.fixed-img {
+    width: 50%;  /* Each image takes up 50% of the container width (to fit 2 images) */
+    height: 400px; /* Increased height for both images */
+    object-fit: cover; /* Ensure the full image fills the space without distortion */
+    border-radius: 8px; /* Optional: Adds rounded corners to the images */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.fixed-img:first-child {
+    margin-left: 0; /* Ensures no margin on the left side for the first image */
+}
+
+.fixed-img:last-child {
+    margin-right: 0; /* Ensures no margin on the right side for the second image */
+}
+
+.fixed-img:hover {
+    transform: scale(1.05); /* Slightly increase the size on hover */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Adds a shadow on hover */
+}
+
